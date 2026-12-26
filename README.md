@@ -26,10 +26,10 @@ For doctoral research, I want to study when an adaptive policy should spend limi
 
 My [EQUITAS framework](https://pzg8794.github.io/quantum-research-exhibit/equitas.html) and [proposed clinical research](https://pzg8794.github.io/quantum-research-exhibit/bioinformatics.html) extend these questions to the design of systems people can question and correct. The clinical work is a research direction, not a deployed system.
 
-[Browse the project archive](https://pzg8794.github.io/quantum-research-exhibit/projects.html#archive) · [Quantum project hub](https://github.com/pzg8794/quantum_project_hub) · [Bioinformatics project paper](https://github.com/pzg8794/BIOL550-Project_Paper) · [Inclusive CS unit plan](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio)
+[Browse the project archive](https://pzg8794.github.io/quantum-research-exhibit/projects.html#archive) · [Quantum project hub](https://github.com/pzg8794/quantum_project_hub) · [Mouse RNA-seq reanalysis (team report)](https://github.com/pzg8794/BIOL550-Project_Paper) · [Inclusive CS unit plan](https://github.com/pzg8794/ED452B-Innovative-Unit-Plan-Portfolio)
 
 ## Methods and tools
 
 Online learning and multi-armed bandits, statistical evaluation, reproducible experiments, data visualization and accessible instructional design. I work with Python, R, SQL, Java, C#, C++, Bash, pandas, NumPy, SciPy, scikit-learn, PyTorch, TensorFlow/Keras, XGBoost, SHAP, Git and LaTeX.
 
-[Website](https://garciapiterz.com) · [ORCID](https://orcid.org/0009-0008-5129-2820) · [ResearchGate](https://www.researchgate.net/profile/Piter-Zacari-Garcia-Bautista) · [LinkedIn](https://www.linkedin.com/in/garciapiterz/)
+[Website](https://garciapiterz.com) · [ORCID](https://orcid.org/0009-0008-5129-2820) · [ResearchGate](https://www.researchgate.net/profile/Piter-Garcia-Bautista) · [LinkedIn](https://www.linkedin.com/in/garciapiterz/)
