@@ -2,7 +2,7 @@
 
 I study how learning algorithms allocate scarce resources when they can observe only part of a system. I build simulation pipelines, compare routing policies in quantum networks and teach computer science.
 
-[**Research catalogue · 18 studies**](https://pzg8794.github.io/quantum-research-exhibit/catalogue.html) — Explore findings, figures and limitations from unpublished work in AI fairness, accessibility, RNA prediction and decision-making under uncertainty.
+[**Research catalogue · 19 studies**](https://pzg8794.github.io/quantum-research-exhibit/catalogue.html) — Explore findings, figures and limitations from unpublished work in AI fairness, accessibility, RNA prediction and decision-making under uncertainty.
 
 [**Explore my research**](https://pzg8794.github.io/quantum-research-exhibit/projects.html) · [Experiments and data](https://pzg8794.github.io/quantum-research-exhibit/#evidence) · [Teaching portfolio](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/) · [Technical documentation](https://pzg8794.github.io/Documentation-Portfolio/)
 
